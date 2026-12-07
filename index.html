@@ -3,35 +3,135 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UFC - Transmissão ao Vivo</title>
+    <title>UFC 335 • 12 de Dezembro de 2026</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Oswald & Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        ufcDark: '#0B0B0B',
+                        ufcRed: '#D20A0A',
+                        ufcDark: '#0A0A0A',
+                        ufcCard: '#141414',
+                    },
+                    fontFamily: {
+                        oswald: ['Oswald', 'sans-serif'],
+                        roboto: ['Roboto', 'sans-serif'],
                     }
                 }
             }
         }
     </script>
     <style>
-        body { font-family: 'Roboto', sans-serif; background-color: #0b0b0b; color: #ffffff; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #0A0A0A;
+            color: #FFFFFF;
+        }
     </style>
 </head>
-<body class="bg-ufcDark min-h-screen pb-12">
+<body class="bg-ufcDark min-h-screen py-3 px-3">
 
-    <!-- Cabeçalho / Apenas a Imagem -->
-    <header class="bg-gradient-to-b from-black via-zinc-900 to-ufcDark border-b border-zinc-800 py-4 px-4 text-center">
-        <div class="max-w-md mx-auto flex flex-col items-center justify-center space-y-3">
-            <!-- Banner Gráfico do Card Principal -->
-            <div class="w-full rounded-xl overflow-hidden border border-zinc-700 shadow-2xl bg-black">
-                <img src="images/UFC5412.jpg" alt="UFC - Card Principal" class="w-full h-auto object-cover">
+    <main class="max-w-md mx-auto space-y-3">
+
+        <!-- Cabeçalho UFC 335 e Data -->
+        <section class="bg-gradient-to-r from-red-950/90 via-zinc-900 to-red-950/90 border border-red-600/70 rounded-xl p-3 shadow-[0_0_20px_rgba(210,10,10,0.25)] text-center">
+            <div class="flex items-center justify-center gap-2">
+                <span class="bg-ufcRed text-white font-oswald font-bold text-sm px-2 py-0.5 rounded uppercase tracking-wider">
+                    UFC 335
+                </span>
+                <h1 class="font-oswald text-lg font-bold uppercase tracking-wide text-white">
+                    12 DEZEMBRO DE 2026
+                </h1>
             </div>
-        </div>
-    </header>
+        </section>
+
+        <!-- Horários do Evento -->
+        <section class="bg-ufcCard border border-zinc-800 rounded-xl p-2.5 shadow-lg">
+            <div class="grid grid-cols-3 gap-1.5 text-center">
+                <div class="bg-zinc-900/90 border border-zinc-800 rounded-lg py-2 px-1.5">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-400 block leading-tight">
+                        Preliminares Iniciais
+                    </span>
+                    <span class="font-oswald text-base font-bold text-white block mt-0.5">
+                        19:00
+                    </span>
+                </div>
+
+                <div class="bg-zinc-900/90 border border-zinc-800 rounded-lg py-2 px-1.5">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-zinc-400 block leading-tight">
+                        Card Preliminar
+                    </span>
+                    <span class="font-oswald text-base font-bold text-white block mt-0.5">
+                        21:00
+                    </span>
+                </div>
+
+                <div class="bg-gradient-to-b from-red-950/80 to-zinc-900 border border-red-600/70 rounded-lg py-2 px-1.5">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-red-400 block leading-tight">
+                        Card Principal
+                    </span>
+                    <span class="font-oswald text-base font-bold text-white block mt-0.5">
+                        23:00
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Luta Principal -->
+        <section class="bg-ufcCard border border-zinc-800 rounded-xl overflow-hidden shadow-2xl">
+            <div class="bg-gradient-to-b from-zinc-900 via-zinc-950 to-black pt-3 px-3 pb-3">
+                
+                <!-- Badge Luta Principal -->
+                <div class="text-center mb-2">
+                    <span class="inline-block bg-red-950/90 border border-red-600/60 text-red-400 text-[10px] font-bold uppercase tracking-widest px-2.5 py-0.5 rounded-full">
+                        LUTA PRINCIPAL
+                    </span>
+                </div>
+
+                <!-- Lutadores Frente a Frente -->
+                <div class="grid grid-cols-2 items-end gap-1 relative min-h-[205px]">
+                    <div class="flex flex-col items-center">
+                        <img src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-11/OLIVEIRA_CHARLES_L_11-16.png" alt="Charles Oliveira" class="h-48 w-auto object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.9)]">
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://dmxg5wxfqgb4u.cloudfront.net/styles/athlete_bio_full_body/s3/2024-05/POIRIER_DUSTIN_L_06-01.png" alt="Dustin Poirier" class="h-48 w-auto object-contain drop-shadow-[0_6px_14px_rgba(0,0,0,0.9)]">
+                    </div>
+
+                    <!-- VS Central -->
+                    <span class="absolute left-1/2 bottom-6 -translate-x-1/2 bg-ufcRed text-white font-oswald font-bold text-xs px-2 py-0.5 rounded shadow-lg border border-white/20">
+                        VS
+                    </span>
+                </div>
+
+                <!-- Nomes dos Lutadores -->
+                <div class="grid grid-cols-2 gap-2 text-center border-t border-zinc-800 pt-2.5 mt-1">
+                    <div>
+                        <span class="font-oswald text-sm sm:text-base font-bold uppercase text-white block leading-tight">
+                            CHARLES OLIVEIRA
+                        </span>
+                        <span class="text-[10px] text-zinc-400 uppercase tracking-wider">
+                            Brasil
+                        </span>
+                    </div>
+                    <div>
+                        <span class="font-oswald text-sm sm:text-base font-bold uppercase text-white block leading-tight">
+                            DUSTIN POIRIER
+                        </span>
+                        <span class="text-[10px] text-zinc-400 uppercase tracking-wider">
+                            Estados Unidos
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
 
 </body>
 </html>
